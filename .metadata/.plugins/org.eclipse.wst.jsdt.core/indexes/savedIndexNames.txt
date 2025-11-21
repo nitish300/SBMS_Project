@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\ashok\classes\27-SBMS\workspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3810714161.index
+1355039315.index
+1233324791.index
+3280629181.index
+3759810636.index
+1546485831.index
+1392661703.index

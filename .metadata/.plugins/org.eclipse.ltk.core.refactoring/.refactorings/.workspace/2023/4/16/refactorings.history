@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;36_SB_MS_Config_Server&apos;" deleteContents="false" description="Delete resource &apos;36_SB_MS_Config_Server&apos;" element1="/36_SB_MS_Config_Server" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1681826922017"/>&#x0A;<refactoring comment="Delete resource &apos;37_SB_MS_Config_Server_Client_App&apos;" deleteContents="false" description="Delete resource &apos;37_SB_MS_Config_Server_Client_App&apos;" element1="/37_SB_MS_Config_Server_Client_App" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1681826926781"/>
+</session>

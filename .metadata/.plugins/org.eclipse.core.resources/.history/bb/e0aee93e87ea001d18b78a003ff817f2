@@ -1,0 +1,9 @@
+package in.ashokit.model;
+
+public class Order {
+
+	private String orderId;
+	private Double orderPrice;
+	private String customerEmail;
+
+}

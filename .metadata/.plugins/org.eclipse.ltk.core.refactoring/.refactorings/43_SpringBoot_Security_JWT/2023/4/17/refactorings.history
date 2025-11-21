@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.ashokit.util&apos; to &apos;43_Spring_Security_JWT_App/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;43_SpringBoot_Security_JWT&apos;&#x0D;&#x0A;- Destination element: &apos;43_Spring_Security_JWT_App/src/main/java&apos;&#x0D;&#x0A;- Original element: &apos;43_SpringBoot_Security_JWT/src/main/java/com.ashokit.util&apos;" description="Copy package" destination="=43_Spring_Security_JWT_App/src\/main\/java" element1="/src\/main\/java&lt;com.ashokit.util" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1682607056069" version="1.0"/>
+</session>

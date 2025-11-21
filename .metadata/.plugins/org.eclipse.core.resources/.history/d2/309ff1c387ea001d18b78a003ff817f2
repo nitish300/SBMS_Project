@@ -1,0 +1,22 @@
+package in.ashokit.config;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.core.DefaultKafkaProducerFactory;
+import org.springframework.kafka.core.ProducerFactory;
+
+import in.ashokit.model.Order;
+
+@Configuration
+public class KafkaProduceConfig {
+
+	public ProducerFactory<String, Order> producerFactory() {
+
+		Map<String, Object> configProps = new HashMap<>();
+
+		return new DefaultKafkaProducerFactory<>(configProps);
+	}
+
+}

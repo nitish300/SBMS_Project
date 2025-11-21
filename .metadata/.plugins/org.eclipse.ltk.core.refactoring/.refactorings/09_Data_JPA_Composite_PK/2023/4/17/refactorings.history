@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;application.yml&apos; to &apos;41_Spring_Security_JDBC_Auth_App/src/main/resources&apos;&#x0D;&#x0A;- Original project: &apos;09_Data_JPA_Composite_PK&apos;&#x0D;&#x0A;- Destination element: &apos;41_Spring_Security_JDBC_Auth_App/src/main/resources&apos;&#x0D;&#x0A;- Original element: &apos;application.yml&apos;" description="Copy file" destination="=41_Spring_Security_JDBC_Auth_App/src\/main\/resources" element1="src/main/resources/application.yml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1682432432959" units="0" version="1.0"/>
+</session>

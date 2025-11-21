@@ -1,0 +1,16 @@
+package in.ashokit.controller;
+
+import org.springframework.stereotype.Controller;
+
+import in.ashokit.service.UserService;
+
+@Controller
+public class UserController {
+
+	private UserService service;
+	
+	public UserController(UserService service) {
+		this.service  = service;
+	}
+	
+}

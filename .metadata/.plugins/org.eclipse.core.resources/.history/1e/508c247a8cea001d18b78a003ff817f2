@@ -1,0 +1,15 @@
+package in.ashokit.config;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.core.ConsumerFactory;
+
+import in.ashokit.model.Order;
+
+@Configuration
+public class KafkaConsumerConfig {
+	
+	public ConsumerFactory<String, Order> consumerFactory(){
+		
+	}
+
+}

@@ -1,0 +1,11 @@
+package in.ashokit.router;
+
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class GreetRouter {
+	
+	
+	// hello ===> GreetingHandl :: handleGreet
+
+}

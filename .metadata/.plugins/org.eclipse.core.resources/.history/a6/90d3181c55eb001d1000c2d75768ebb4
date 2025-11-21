@@ -1,0 +1,48 @@
+package in.ashokit.config;
+
+import org.springframework.batch.core.configuration.annotation.EnableBatchProcessing;
+import org.springframework.batch.item.file.FlatFileItemReader;
+import org.springframework.batch.item.file.LineMapper;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.core.io.FileSystemResource;
+
+import in.ashokit.entity.Customer;
+
+@Configuration
+@EnableBatchProcessing
+public class CsvBatchConfig {
+
+	// create Reader
+	
+	@Bean
+	public FlatFileItemReader<Customer> customerReader(){
+		
+		FlatFileItemReader<Customer> itemReader = new FlatFileItemReader<>();
+		
+		itemReader.setResource(new FileSystemResource("src/main/resources/customers.csv"));
+		itemReader.setName("csv-reader");
+		itemReader.setLinesToSkip(1);
+		itemReader.setLineMapper(lineMapper());
+		
+		return itemReader;
+		
+	}
+
+	private LineMapper<Customer> lineMapper() {
+		
+		
+		
+		
+		return null;
+	}
+
+	// create processor
+
+	// create writer
+
+	// create step
+
+	// create job
+
+}

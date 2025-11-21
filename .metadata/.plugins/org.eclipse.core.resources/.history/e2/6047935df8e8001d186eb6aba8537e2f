@@ -1,0 +1,15 @@
+package in.ashokit.service;
+
+import org.springframework.data.redis.core.RedisTemplate;
+import org.springframework.stereotype.Service;
+
+import in.ashokit.model.User;
+
+@Service
+public class UserService {
+	
+	public UserService(RedisTemplate<String, User> redisTemplate) {
+		
+	}
+
+}

@@ -1,0 +1,9 @@
+package in.ashokit.config;
+
+import org.springframework.batch.item.ItemProcessor;
+
+public class CustomerProcessor implements ItemProcessor<Customer, Customer>{
+	
+	
+
+}

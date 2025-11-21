@@ -1,0 +1,20 @@
+package in.ashokit.config;
+
+import org.springframework.batch.core.configuration.annotation.EnableBatchProcessing;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+@EnableBatchProcessing
+public class CsvBatchConfig {
+
+	// create Reader
+
+	// create processor
+
+	// create writer
+
+	// create step
+
+	// create job
+
+}

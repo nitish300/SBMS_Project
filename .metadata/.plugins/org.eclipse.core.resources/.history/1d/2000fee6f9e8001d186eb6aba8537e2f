@@ -1,0 +1,23 @@
+package in.ashokit.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+
+import in.ashokit.service.UserService;
+
+@Controller
+public class UserController {
+
+	private UserService service;
+	
+	public UserController(UserService service) {
+		this.service  = service;
+	}
+	
+	@PostMapping("/user")
+	public String add(@RequestBody User user) {
+		return service.addUser(user);
+	}
+	
+}

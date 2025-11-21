@@ -1,0 +1,19 @@
+package in.ashokit.router;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.reactive.function.server.RouterFunction;
+import org.springframework.web.reactive.function.server.ServerResponse;
+
+import in.ashokit.handler.GreetingHandl;
+
+@Configuration
+public class GreetRouter {
+	
+	
+	//  /hello ===> GreetingHandl :: handleGreet
+	
+	public RouterFunction<ServerResponse> route(GreetingHandl greetingHandler){
+		
+	}
+
+}

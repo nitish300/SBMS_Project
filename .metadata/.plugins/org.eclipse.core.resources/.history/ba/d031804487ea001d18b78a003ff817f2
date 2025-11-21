@@ -1,0 +1,10 @@
+package in.ashokit.model;
+
+@Data
+public class Order {
+
+	private String orderId;
+	private Double orderPrice;
+	private String customerEmail;
+
+}
