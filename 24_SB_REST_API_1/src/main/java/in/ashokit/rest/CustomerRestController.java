@@ -13,9 +13,9 @@ import in.ashokit.binding.Customer;
 public class CustomerRestController {
 
 	@GetMapping(
-			value="/customer",
-			produces = {"application/xml" , "application/json"}
-	)
+			value = "/customer",
+			produces = { "application/xml", "application/json" }
+			)
 	public Customer getCustomer() {
 		Customer c = new Customer();
 		c.setName("John");
@@ -23,12 +23,8 @@ public class CustomerRestController {
 		c.setGender("Male");
 		return c;
 	}
-	
-	@PostMapping(
-			value = "/customer",
-			consumes = {"application/xml", "application/json"},
-			produces = {"text/plain"}
-	)
+
+	@PostMapping(value = "/customer", consumes = { "application/xml", "application/json" }, produces = { "text/plain" })
 	public ResponseEntity<String> addCustomer(@RequestBody Customer customer) {
 		System.out.println(customer);
 		// logic to insert customer in db
